@@ -7,5 +7,3 @@ A simple Python-based Password Generator that creates strong, random, and secure
 - Uses letters, digits, and symbols
 - Beginner-friendly Python project
 - Runs in terminal
-
-## 📌 How to Run
